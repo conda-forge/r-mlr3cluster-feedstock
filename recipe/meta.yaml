@@ -1,4 +1,4 @@
-{% set version = "0.7.0" %}
+{% set version = "0.8.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/mlr3cluster_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/mlr3cluster/mlr3cluster_{{ version }}.tar.gz
-  sha256: c152a608141e6e6f0ad56c03331152aebb5d8cb6b525838a5537e904cd75ec04
+  sha256: da8c3566742b5930028b87804a4d2400b6939b9c6208be232142489173d58049
 
 build:
   number: 0
